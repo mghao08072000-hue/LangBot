@@ -1,0 +1,13 @@
+{
+  "install": "uv sync --dev && (test -f web/.env || cp web/.env.example web/.env) && pnpm --dir web install --frozen-lockfile --force",
+  "terminals": [
+    {
+      "name": "Backend",
+      "command": "uv run main.py"
+    },
+    {
+      "name": "Frontend",
+      "command": "pnpm --dir web dev"
+    }
+  ]
+}
